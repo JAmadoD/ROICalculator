@@ -480,7 +480,7 @@ class MainWindow(QMainWindow):
             "<p>Works fully offline. Nothing is sent anywhere.</p>"
             f"<p>Your data is stored in:<br>{self.store.data_dir}</p>"
             "<p>ROI Calculator by Joshua Amado. Free and source available under the "
-            "AmadOpenSource License 1.0: free to use for anything, including at work, "
+            "AmadoOpenSource License 1.0: free to use for anything, including at work, "
             "but the software itself may not be sold. "
             "See the LICENSE file.</p>",
         )

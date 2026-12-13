@@ -149,7 +149,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-ROI Calculator is free and source available under the AmadOpenSource License 1.0. See [LICENSE](LICENSE) for the full terms.
+ROI Calculator is free and source available under the AmadoOpenSource License 1.0. See [LICENSE](LICENSE) for the full terms.
 
 - You may use it for anything, including in your business and to make money, and your results are yours.
 - You may not sell the software itself, charge others to use or host it, or turn it into a paid or closed product.
